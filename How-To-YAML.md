@@ -16,6 +16,6 @@ In this example, our YAML starts off named "Apartment" which consists of two sma
 
 You might notice that the structure is similar to what we saw earlier with the list of books, but instead of using a hyphen, we use indentation and a colon (:) to separate the key and value.
 
-In these structures, indentation is key to showing relationship. Notice that "Bedroom" and "Kitchen" are indented in one level further than "Apartment" this establishes the relationship, that both "Bedroom" and "Kitchen" are properties of "Apartment", or in other words- they "belong" to "Apartment". This same pattern can be further observed with the properties "Size", "Doors", and "Windows" all being one indent in further from their respective parents. Once again, this establishes the relationship that these are properties of the text directly above.
+In these structures, indentation is key to showing relationship. "Bedroom" and "Kitchen" are indented one level further than "Apartment". This establishes the relationship that both "Bedroom" and "Kitchen" are properties of "Apartment", or in other words, they belong to "Apartment". Similarly, "Size", "Doors", and "Windows" are indented one level further than their respective parents. Once again, this establishes that they are properties of their parents.
 
-By mastering these structures, you can express and understand very complex relationships at a glance. YAML is used very heavily throughout the configuration of Project Lotus, so it is useful to get familiar with it as a data format.
+By mastering these structures, you will be able to effortlessly comprehend and convey intricate relationships. YAML plays a crucial role in configuring Project Lotus, so it is valuable to acquaint yourself with this data format.
