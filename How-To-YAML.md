@@ -2,7 +2,7 @@ YAML stands for "YAML Ain't Markup Language." It's a human-readable data seriali
 
 Imagine you have a bunch of information that you want to store, like a list of your favorite books. In YAML, you can represent this information in a structured way. Let's take a look at an example:
 
-![image](https://github.com/ImaMapleTree/Lotus/assets/59880284/26d60ec4-ec06-478f-bcfc-6875f14a3c29)
+![image](https://github.com/ImaMapleTree/Lotus/assets/59880284/23f56a9c-15a4-4ca8-8e16-0b6c683953a0)
 
 In this example, we have a list of books. Each book is represented by a set of key-value pairs. The keys, such as "title," "author," and "year," represent different properties or attributes of the book. The corresponding values, like "The Great Gatsby" and "F. Scott Fitzgerald," provide the actual data.
 
