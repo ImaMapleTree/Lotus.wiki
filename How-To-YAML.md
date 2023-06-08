@@ -4,7 +4,7 @@ Imagine you have a bunch of information that you want to store, like a list of y
 
 ![image](https://github.com/ImaMapleTree/Lotus/assets/59880284/23f56a9c-15a4-4ca8-8e16-0b6c683953a0)
 
-In this example, we have a list of books. Each book is represented by a set of key-value pairs. The keys, such as "title", "author", and "year", represent different properties or attributes of the book. The corresponding values, like "The Great Gatsby" and "F. Scott Fitzgerald," provide the actual data.
+In this example, we have a list of books. Each book is represented by a set of key-value pairs. The keys, such as "title", "author", and "year", represent different properties or attributes of the book. The corresponding values, like "The Great Gatsby", "F. Scott Fitzgerald", and 1925, provide the actual data.
 
 Notice that the structure is defined using indentation. The hyphen (-) denotes the start of a new item in the list.
 
