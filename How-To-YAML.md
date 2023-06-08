@@ -8,7 +8,7 @@ In this example, we have a list of books. Each book is represented by a set of k
 
 Indentation is used to define the structure. The hyphen (-) denotes the start of a new item in the list. It is important to maintain proper indenting otherwise the structure may become invalid.
 
-Now, let's get a little bit more complex. Let's say you wanted to represent an apartment with multiple rooms. Each room should have a size, a number of doors, and a number of windows. Let's see how we could represent something like that in YAML:
+Now, let's get a little bit more complex. Say you wanted to represent an apartment with multiple rooms. Each room should have a size, a number of doors, and a number of windows. Let's see how we could represent something like that in YAML:
 
 ![image](https://github.com/ImaMapleTree/Lotus/assets/59880284/05ef3f59-b9cf-4b5e-98a1-d4bf0f46450a)
 
