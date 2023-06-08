@@ -7,4 +7,4 @@ Templates are pieces of text that the host defines in a "templates" file (more o
 **Getting started**
 Getting started with templates is super easy! First you'll need to navigate to your Among Directory (where Project Lotus is installed). In there you should see a folder called "LOTUS_DATA", open that folder! Next there should be a file called "Templates.yaml", this is the file where all templates are stored.
 ![image](https://github.com/ImaMapleTree/Lotus/assets/59880284/344cb51d-6f37-49e0-81f6-5dce94ee1f5c)\
-Upon opening the file, you should be greeted to **two** sections: a "Variables" section (indicated by the word "Variables") and a "Templates" section. Depending on if you already had templates from an older version of the game, the "Templates" section may have some entries under it.
+Upon opening the file, you should be greeted to **two** sections; a "Variables" section (indicated by the word "Variables") and a "Templates" section. Depending on if you already had templates from an older version of the game, the "Templates" section may have some entries under it.
