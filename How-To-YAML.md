@@ -6,7 +6,7 @@ Imagine you have a bunch of information that you want to store, like a list of y
 
 In this example, we have a list of books. Each book is represented by a set of key-value pairs. The keys ("title", "author", and "year") represent different properties or attributes of the book. The corresponding values ("The Great Gatsby", "fihte", "year") provide the actual data.
 
-Notice that the structure is defined using indentation. The hyphen (-) denotes the start of a new item in the list.
+Indentation is used to define the structure. The hyphen (-) denotes the start of a new item in the list.
 
 Now, let's get a little bit more complex. Let's say you wanted to represent an apartment with multiple rooms. Each room should have a size, a number of windows, and a number of doors. Let's see what how we could represent something like that in YAML:
 
